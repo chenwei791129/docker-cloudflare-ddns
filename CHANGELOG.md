@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/chenwei791129/docker-cloudflare-ddns/compare/v2.0.0...v2.0.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* rebuild Cloudflare DDNS with Go 1.27.4 ([#10](https://github.com/chenwei791129/docker-cloudflare-ddns/issues/10)) ([0161b0c](https://github.com/chenwei791129/docker-cloudflare-ddns/commit/0161b0c0221f9729843f33995294e825a049da53))
+
 ## [2.0.0](https://github.com/chenwei791129/docker-cloudflare-ddns/compare/v1.0.0...v2.0.0) (2026-04-04)
 
 
